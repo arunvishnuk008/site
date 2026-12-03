@@ -37,7 +37,7 @@ func main() {
 	)
 	// cors
 	options := cors.Options{
-		AllowedOrigins: []string{"http://localhost:4200","https://crimson-sunrise.site","http://localhost:8080"},
+		AllowedOrigins: []string{"http://localhost:4200","https://crimson-sunrise.site","http://localhost:8080","https://arun.netbird.kizhinippuram.org"},
 		AllowedMethods: []string{http.MethodGet, http.MethodPost, http.MethodPut, http.MethodDelete, http.MethodHead, http.MethodOptions},
 		AllowCredentials: true,
 		AllowedHeaders: []string{"*"},
